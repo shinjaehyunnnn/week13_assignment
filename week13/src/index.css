@@ -1,0 +1,90 @@
+.title {
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        font-weight: 600;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .loadInput {
+        width: 20%;
+        padding: 8px 10px;
+        margin-left : 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .container {
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+
+    .btnset {
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .btn {
+        color: white;
+        font-size: x-small;
+    }
+
+    .btnCreateLoad {
+        background-color: yellowgreen;
+    }
+
+    .btnCreateLoad:hover {
+        background-color: greenyellow;
+    }
+
+    .btnUpdate {
+        background-color: cornflowerblue;
+    }
+
+    .btnUpdate:hover {
+        background-color: deepskyblue;
+    }
+
+    .btnDelete {
+        background-color: red;
+    }
+
+    .btnDelete:hover {
+        background-color: orangered;
+    }
+
+    .btnList {
+        background-color: gray;
+    }
+
+    .btnList:hover {
+        background-color: darkgray;
+    }
+
+    .list {
+        border: 1px solid beige;
+        border-radius: 5px;
+        padding: 10px;
+        background-color:beige;
+    }
+
+    table {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    @media (max-width: 768px) {
+        .list {
+        margin-left: 0;
+        margin-top: 15px;
+        font-size: 10px;
+    }
+    }
